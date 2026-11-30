@@ -176,15 +176,9 @@ def pipeline():
     return window("pipeline.py", h, "".join(body), css, label="Pipeline: data, train, compress, deploy")
 
 
-# ---------------------------------------------------------------- contributions header
-def contrib_header():
-    body = t(40, 74, f'# contributions.log — <tspan fill="{DIM}">one square per day, one snake per year</tspan>', 13, MUTED)
-    return window("contributions.log", 96, body, label="Contributions")
-
-
 if __name__ == "__main__":
     icons, out = sys.argv[1], sys.argv[2]
-    cards = {"about.svg": about(), "stack.svg": stack(icons), "pipeline.svg": pipeline(), "contributions.svg": contrib_header()}
+    cards = {"about.svg": about(), "stack.svg": stack(icons), "pipeline.svg": pipeline()}
     for name, svg in cards.items():
         with open(os.path.join(out, name), "w", encoding="utf-8") as f:
             f.write(svg)

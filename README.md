@@ -6,21 +6,13 @@
 <a href="https://huggingface.co/HAMMALE"><img src="https://img.shields.io/badge/Hugging_Face-0d1424?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" /></a>
 <a href="https://github.com/hammale2003?tab=repositories"><img src="https://img.shields.io/badge/Projects-0d1424?style=for-the-badge&logo=github&logoColor=a78bfa" alt="Projects" /></a>
 
-<br/><br/>
-
 <img src="assets/about.svg" width="100%" alt="About me: research, build, impact" />
-
-<br/><br/>
 
 <img src="assets/stack.svg" width="100%" alt="My stack: AI/ML, backend, frontend, infra" />
 
-<br/><br/>
-
 <img src="assets/pipeline.svg" width="100%" alt="How I take an idea to production: data, train, compress, deploy" />
 
-<br/><br/>
-
-<img src="assets/contributions.svg" width="100%" alt="Contributions" />
+<img src="assets/stats.svg" width="100%" alt="Live GitHub stats: repositories, stars, contributions, streaks, weekly activity, top languages" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hammale2003/hammale2003/output/github-snake-neon.svg" />

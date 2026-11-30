@@ -1,55 +1,54 @@
 <div align="center">
 
-# <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"> I'm Hammale Mourad
+<img src="assets/terminal.svg" width="100%" alt="My portrait compiling into ASCII art, written with my own name, then my profile printed like neofetch" />
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=AI+Engineer+Student+%40+CentraleSup%C3%A9lec;Building+LegalTech+%7C+HealthTech+%7C+FinTech;Generative+AI+%2B+Deep+Learning;From+Ideas+to+Real+Impact+🚀)](https://git.io/typing-svg)
-
-<a href="https://www.linkedin.com/in/hammale-mourad-5117a5247/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://huggingface.co/HAMMALE"><img src="https://img.shields.io/badge/🤗-Hugging%20Face-FFD21E?style=for-the-badge"/></a>
-
-</div>
-
----
-
-<div align="center">
-
-**Deep Learning** • **Generative AI** • **LLMs** • **Computer Vision** • **Speech AI** • **Reinforcement Learning**  
-**Knowledge Distillation** • **Model Compression** • **Quantization** • **Continual Learning** • **AI Agents**  
-**LegalTech** • **HealthTech** • **FinTech** • **Startup Innovation** • **Research & Leadership**
+<a href="https://www.linkedin.com/in/hammale-mourad-5117a5247/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://huggingface.co/HAMMALE"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" /></a>
+<img src="https://komarev.com/ghpvc/?username=hammale2003&style=flat-square&color=6366f1&label=profile+views" />
 
 </div>
 
----
+### `model_card.yaml`
 
-## Tech Arsenal
+```yaml
+model_id: hammale2003/mourad
+base_model: ai-engineering @ CentraleSupélec
+architecture: student → researcher → builder
+trained_on:
+  - deep learning, computer vision, speech
+  - generative AI, LLMs, RAG, AI agents
+fine_tuned_for: [LegalTech, HealthTech, FinTech]
+compression: [knowledge distillation, quantization, continual learning]
+inference:
+  backend: Ruby on Rails, Rust
+  frontend: React, TypeScript
+  ml: Python, PyTorch, Hugging Face
+license: open to collaborate
+```
 
-<div align="center">
+### Stack
 
-### AI/ML
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=rust,ruby,rails,react,ts,nextjs,tailwind&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,azure,githubactions,linux&theme=dark" />
+</p>
 
-### Generative AI
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/🦜_LangChain-1C3C3C?style=for-the-badge)
-![Stable Diffusion](https://img.shields.io/badge/Stable_Diffusion-0000FF?style=for-the-badge)
+<p align="center">
+  <img src="https://img.shields.io/badge/LLMs-111827?style=flat-square&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Transformers-111827?style=flat-square&logo=huggingface&logoColor=FFD21E" />
+  <img src="https://img.shields.io/badge/LangChain-111827?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_Agents-111827?style=flat-square&logo=probot&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-111827?style=flat-square&logo=elasticsearch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Diffusion_Models-111827?style=flat-square&logo=pytorch&logoColor=EE4C2C" />
+</p>
 
+### Training loss
 
-</div>
-
----
-
-## Contribution 
-
-<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hammale2003/hammale2003/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hammale2003/hammale2003/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/hammale2003/hammale2003/output/github-snake.svg" />
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/hammale2003/hammale2003/output/github-snake.svg" />
 </picture>
-</div>
 
-
-
+<sub>The terminal above is generated from my photo by <a href="tools/build_terminal.py"><code>tools/build_terminal.py</code></a>: every letter of the portrait is my name, coloured by one pixel.</sub>
